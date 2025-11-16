@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781640f2cbc48da4a8f094962ff0b42e, type: 3}
+  m_Name: Pregunta_49
+  m_EditorClassIdentifier: 
+  pregunta: "\xBFQu\xE9 es el 'Bal\xF3n de Oro'?"
+  respuestas:
+  - "Trofeo al m\xE1ximo goleador"
+  - "Premio al mejor jugador de f\xFAtbol del a\xF1o"
+  - Trofeo al mejor portero
+  - Premio al juego limpio
+  indiceRespuestaCorrecta: 1

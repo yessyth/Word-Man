@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781640f2cbc48da4a8f094962ff0b42e, type: 3}
+  m_Name: Pregunta_63
+  m_EditorClassIdentifier: 
+  pregunta: "\xBFQu\xE9 es una 'direcci\xF3n IP'?"
+  respuestas:
+  - "La direcci\xF3n f\xEDsica de una computadora"
+  - "Una etiqueta num\xE9rica que identifica un dispositivo en una red"
+  - Un nombre de usuario
+  - "Una contrase\xF1a de red"
+  indiceRespuestaCorrecta: 1
